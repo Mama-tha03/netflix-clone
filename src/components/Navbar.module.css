@@ -1,0 +1,52 @@
+.navbar {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  height: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 60px;
+  z-index: 1000;
+  transition: background 0.4s ease;
+}
+
+.scrolled {
+  background-color: #141414;
+}
+
+.logo {
+  color: #E50914;
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.navLinks {
+  display: flex;
+  gap: 20px;
+  font-size: 0.9rem;
+}
+
+.navLinks span {
+  color: #b3b3b3;
+  cursor: pointer;
+  transition: color 0.3s;
+}
+
+.navLinks span:hover {
+  color: white;
+}
+
+.rightSection {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.gradient {
+  position: absolute;
+  bottom: -20px;
+  width: 100%;
+  height: 50px;
+  background: linear-gradient(to bottom, transparent, #141414);
+}
